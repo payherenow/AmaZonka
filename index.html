@@ -3,108 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <defs>
-  <filter id="neonOrange">
-    <feGaussianBlur stdDeviation="3" result="blur"/>
-    <feMerge>
-      <feMergeNode in="blur"/>
-      <feMergeNode in="SourceGraphic"/>
-    </feMerge>
-  </filter>
-  <filter id="neonPink">
-    <feGaussianBlur stdDeviation="3" result="blur"/>
-    <feMerge>
-      <feMergeNode in="blur"/>
-      <feMergeNode in="SourceGraphic"/>
-    </feMerge>
-  </filter>
-  <filter id="neonBlue">
-    <feGaussianBlur stdDeviation="3" result="blur"/>
-    <feMerge>
-      <feMergeNode in="blur"/>
-      <feMergeNode in="SourceGraphic"/>
-    </feMerge>
-  </filter>
-</defs>
-
-<!-- Декоративна дуга -->
-<path d="M34 48 Q120 -10 206 48"
-      fill="none" stroke="#ff9b25" stroke-width="3"
-      stroke-linecap="round" filter="url(#neonOrange)"/>
-
-<!-- Пакет зліва -->
-<path d="M72 35 L111 35 L116 75 L78 75 Z"
-      fill="#171024" stroke="#ff36d9" stroke-width="3"
-      filter="url(#neonPink)"/>
-<path d="M83 35 Q83 13 94 13 Q106 13 106 35"
-      fill="none" stroke="#ff36d9" stroke-width="3"
-      filter="url(#neonPink)"/>
-<path d="M91 47 L98 47 M94.5 43.5 L94.5 51"
-      stroke="#ff9b25" stroke-width="2.5"
-      stroke-linecap="round" filter="url(#neonOrange)"/>
-
-<!-- Пакет справа -->
-<path d="M137 25 L174 25 L179 65 L141 65 Z"
-      fill="#10172c" stroke="#24bfff" stroke-width="3"
-      filter="url(#neonBlue)"/>
-<path d="M148 25 Q148 5 158 5 Q169 5 169 25"
-      fill="none" stroke="#24bfff" stroke-width="3"
-      filter="url(#neonBlue)"/>
-
-<!-- Ручка візка -->
-<path d="M25 54 L43 54 L57 112"
-      fill="none" stroke="#ffb12b" stroke-width="6"
-      stroke-linecap="round" stroke-linejoin="round"
-      filter="url(#neonOrange)"/>
-
-<!-- Корпус візка -->
-<path d="M48 70 L210 70 L188 125 L66 125 Z"
-      fill="#20101b" fill-opacity="0.75"
-      stroke="#ff9b25" stroke-width="4"
-      stroke-linejoin="round" filter="url(#neonOrange)"/>
-
-<!-- Верхній край -->
-<path d="M48 70 L210 70"
-      stroke="#fff0a1" stroke-width="3"
-      filter="url(#neonOrange)"/>
-
-<!-- Деталі візка -->
-<path d="M78 82 L184 82 M84 98 L178 98"
-      stroke="#ff4cba" stroke-width="2"
-      stroke-linecap="round" filter="url(#neonPink)"/>
-
-<!-- Коробка всередині -->
-<path d="M105 83 L139 83 L139 111 L105 111 Z"
-      fill="#25132b" stroke="#ffb12b" stroke-width="2.5"
-      filter="url(#neonOrange)"/>
-<path d="M105 83 L122 93 L139 83 M122 93 L122 111"
-      fill="none" stroke="#ffcf54" stroke-width="2"
-      filter="url(#neonOrange)"/>
-
-<!-- Колеса -->
-<circle cx="84" cy="140" r="10"
-        fill="#100b18" stroke="#ff9b25" stroke-width="4"
-        filter="url(#neonOrange)"/>
-<circle cx="84" cy="140" r="3" fill="#fff0a1"/>
-<circle cx="178" cy="140" r="10"
-        fill="#100b18" stroke="#ff9b25" stroke-width="4"
-        filter="url(#neonOrange)"/>
-<circle cx="178" cy="140" r="3" fill="#fff0a1"/>
-
-<!-- Зірки -->
-<path d="M34 91 L37 99 L45 102 L37 105 L34 113 L31 105 L23 102 L31 99 Z"
-      fill="#ffdf38" filter="url(#neonOrange)"/>
-<path d="M205 27 L208 35 L216 38 L208 41 L205 49 L202 41 L194 38 L202 35 Z"
-      fill="#ffdf38" filter="url(#neonOrange)"/>
-<circle cx="190" cy="55" r="3" fill="#24bfff"
-        filter="url(#neonBlue)"/>
-<circle cx="55" cy="35" r="3" fill="#ff36d9"
-        filter="url(#neonPink)"/>
-
-<!-- Нижній декоративний штрих -->
-<path d="M58 158 Q120 174 202 153"
-      fill="none" stroke="#24bfff" stroke-width="2.5"
-      stroke-linecap="round" filter="url(#neonBlue)"/>
 <title>AmaZonka Shop</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1009,6 +907,35 @@ animation: none;
 <div class="container">
 
   <!-- HEADER -->
+   <div class="header">
+
+<div class="amazon-neon-emblem" aria-label="Неонова емблема магазину з візком і покупками">
+  <svg viewBox="0 0 240 170" xmlns="http://www.w3.org/2000/svg" role="img">
+    <defs>
+      <filter id="neonOrange" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="neonPink" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="neonBlue" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <path d="M34 48 Q120 -10 206 48" fill="none" stroke="#ff9b25" stroke-width="3" stroke-linecap="round" filter="url(#neonOrange)"/>
+    <path d="M72 35 L111 35 L116 75 L78 75 Z" fill="#171024" stroke="#ff36d9" stroke-width="3" filter="url(#neonPink)"/>
+    <path d="M83 35 Q83 13 94 13 Q106 13 106 35" fill="none" stroke="#ff36d9" stroke-width="3" filter="url(#neonPink)"/>
+    <path d="M137 25 L174 25 L179 65 L141 65 Z" fill="#10172c" stroke="#24bfff" stroke-width="3" filter="url(#neonBlue)"/>
+    <path d="M148 25 Q148 5 158 5 Q169 5 169 25" fill="none" stroke="#24bfff" stroke-width="3" filter="url(#neonBlue)"/>
+    <path d="M25 54 L43 54 L57 112" fill="none" stroke="#ffb12b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonOrange)"/>
+    <path d="M48 70 L210 70 L188 125 L66 125 Z" fill="#20101b" fill-opacity=".75" stroke="#ff9b25" stroke-width="4" stroke-linejoin="round" filter="url(#neonOrange)"/>
+    <path d="M48 70 L210 70" stroke="#fff0a1" stroke-width="3" filter="url(#neonOrange)"/>
+    <path d="M78 82 L184 82 M84 98 L178 98" stroke="#ff4cba" stroke-width="2" stroke-linecap="round" filter="url(#neonPink)"/>
+    <path d="M105 83 L139 83 L139 111 L105 111 Z" fill="#25132b" stroke="#ffb12b" stroke-width="2.5" filter="url(#neonOrange)"/>
+    <path d="M105 83 L122 93 L139 83 M122 93 L122 111" fill="none" stroke="#ffcf54" stroke-width="2" filter="url(#neonOrange)"/>
+    <circle cx="84" cy="140" r="10" fill="#100b18" stroke="#ff9b25" stroke-width="4" filter="url(#neonOrange)"/><circle cx="84" cy="140" r="3" fill="#fff0a1"/>
+    <circle cx="178" cy="140" r="10" fill="#100b18" stroke="#ff9b25" stroke-width="4" filter="url(#neonOrange)"/><circle cx="178" cy="140" r="3" fill="#fff0a1"/>
+    <path d="M34 91 L37 99 L45 102 L37 105 L34 113 L31 105 L23 102 L31 99 Z" fill="#ffdf38" filter="url(#neonOrange)"/>
+    <path d="M205 27 L208 35 L216 38 L208 41 L205 49 L202 41 L194 38 L202 35 Z" fill="#ffdf38" filter="url(#neonOrange)"/>
+    <circle cx="190" cy="55" r="3" fill="#24bfff" filter="url(#neonBlue)"/><circle cx="55" cy="35" r="3" fill="#ff36d9" filter="url(#neonPink)"/>
+    <path d="M58 158 Q120 174 202 153" fill="none" stroke="#24bfff" stroke-width="2.5" stroke-linecap="round" filter="url(#neonBlue)"/>
+  </svg>
+</div>
+
   <div class="header">
 
 <defs>
